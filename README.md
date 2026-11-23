@@ -1,21 +1,18 @@
-### Hi, I'm Jiasheng Lin (August)
+### Hi, I'm Jiasheng Lin (林佳胜)
 
-Undergraduate in **Data Science & Big Data Technology** at the **University of Science and Technology of China (USTC)**.
+Undergraduate in Data Science at the School of AI and Data Science, [USTC](https://en.ustc.edu.cn/) (expected 2028).
+I like building systems where a learned or rule-based decision has to prove itself with measurements on real hardware.
 
-- **Research Interests**: Recommender Systems (Popularity Bias & Evaluation Methodology), Reinforcement Learning, and Mobile / OS Resource Scheduling
-- **Engineering Focus**: Rust & Modern C++ Systems, FastAPI / TypeScript Full-Stack, HPC (Slurm / Apptainer) Pipelines, and AI Agent Tooling
+**Interests:** on-device AI systems · ML systems & resource scheduling · reinforcement learning<br>
+**Now:** undergraduate researcher in Prof. Chao Wang's group (recommender systems); open to full-time research internships, Jan–Jun 2027.
 
-#### Selected Projects
+#### Selected work
 
-| Project | Role | Stack | Summary |
-| :--- | :--- | :--- | :--- |
-| [**DiPECS**](https://github.com/114August514/DiPECS) | Core Dev & Eval Lead | Rust, Android NDK | Local-first Android AIOS prototype with `PrivacyAirGap`, policy-sealed `AuthorizedAction`, HMAC bridge & Pixel 6a real-device benchmarks (`-71.6%` app cold-start, `-95.7%` file prefetch) |
-| [**hok1v1-tactical-mask**](https://github.com/114August514/hok1v1-tactical-mask) | Solo Author | Python, PyTorch, RL | Consistent pre-sampling tactical action masking for short-budget PPO in Honor of Kings 1v1 (`0.00 → 1.00` win rate vs. `common_ai` in 30-min cold-start ablations) |
-| [**107-workspace**](https://github.com/114August514/107-workspace) | Architect & Core Dev | FastAPI, React, TypeScript, Slurm | Collaborative HPC workspace for USTC 107 platform with hexagonal backend architecture, pinned OpenAPI client & 59 test suites |
-| [**USTC-XeF2/unibot**](https://github.com/USTC-XeF2/unibot) | Core Contributor | Rust, Tauri, SQLite | Multi-protocol bot debugging platform (`OneBot` / `Milky`), SQLite UUID v7 persistence, packet capture & built-in DevTools |
-| [**ustc-saids-kg**](https://github.com/114August514/ustc-saids-kg) | Project Lead | Python, React, Vite, KaTeX | Curriculum knowledge graph across 15 USTC SAIDS courses (`2,070` KPs, `88%` textbook-grounded) — [Live Site](https://114August514.github.io/ustc-saids-kg/) |
-| [**lean-harness**](https://github.com/114August514/lean-harness) | Author | Python, Shell, CLI | Lightweight, outcome-driven coding agent harness with cross-session continuity & multi-stack project templates |
-| [**lc3_system**](https://github.com/114August514/lc3_system) | Solo Author | C++17, CMake, Python | Two-pass LC-3 assembler, dual-mode VM simulator (`0x1C3B` sparse format, interactive debugger & OJ CLI) and TOML test framework |
+- **[DiPECS](https://github.com/114August514/DiPECS)** · Rust, Android NDK — Local-first AIOS prototype for Android. Models only *propose* actions; a capability-based policy engine authorizes them before an HMAC-authenticated bridge runs prewarm, prefetch or memory release. I led the governance boundary and the Pixel 6a evaluation: −71.6% cold start on prewarm hits, −95.7% read latency on prefetch hits, plus a negative result (app-level KeepAlive is inert because AMS rewrites `oom_score_adj` within ~4 s). [Docs](https://114august514.github.io/DiPECS/)
+- **[hok1v1-tactical-mask](https://github.com/114August514/hok1v1-tactical-mask)** · Python, PPO — Pre-sampling tactical action masks for Honor of Kings 1v1, stored with each sample so PPO's old/new policy ratio is computed on the same action support. Win rate against the built-in AI went from 0% to 100% in a 30-minute cold-start 2×2 ablation. [Report](https://github.com/114August514/hok1v1-tactical-mask/blob/main/report/main.pdf)
+- **[107 Workspace](https://github.com/114August514/107-workspace)** · FastAPI, React, Slurm — Collaborative workspace for USTC's 107 HPC cluster. I designed and wrote most of the ports-and-adapters backend: immutable run snapshots, Slurm partition/QoS-aware compute plans, validated Apptainer environment releases. Third prize, USTC 107 Cup.
+- **[lc3_system](https://github.com/114August514/lc3_system)** · C++17 — LC-3 two-pass assembler and VM with a sparse multi-segment binary format, an interactive debugger and a TOML-driven test harness.
 
-- **Coursework Archive**: [`ustc-coursework`](https://github.com/114August514/ustc-coursework) · [`pytorch_study`](https://github.com/114August514/pytorch_study)
-- **Contact**: `august114514@mail.ustc.edu.cn` · `augustlin114514@qq.com`
+Also: [ustc-saids-kg](https://github.com/114August514/ustc-saids-kg), a curriculum knowledge graph of 15 courses ([live site](https://114August514.github.io/ustc-saids-kg/)) · [lean-harness](https://github.com/114August514/lean-harness), a lightweight harness for coding agents · contributor to [USTC-XeF2/unibot](https://github.com/USTC-XeF2/unibot) · [coursework archive](https://github.com/114August514/ustc-coursework)
+
+📫 august114514@mail.ustc.edu.cn
